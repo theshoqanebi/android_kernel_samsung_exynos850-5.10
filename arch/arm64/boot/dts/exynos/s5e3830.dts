@@ -2138,7 +2138,7 @@
 		cpu@0001 {
 			device_type = "cpu";
 			compatible = "arm,ananke", "arm,armv8";
-			reg = <0x00 0x100>;
+			reg = <0x00 0x01>;
 			enable-method = "psci";
 			cpu-idle-states = <0x56>;
 			phandle = <0x4f>;
@@ -2147,7 +2147,7 @@
 		cpu@0002 {
 			device_type = "cpu";
 			compatible = "arm,ananke", "arm,armv8";
-			reg = <0x00 0x200>;
+			reg = <0x00 0x02>;
 			enable-method = "psci";
 			cpu-idle-states = <0x56>;
 			phandle = <0x50>;
@@ -2156,7 +2156,7 @@
 		cpu@0003 {
 			device_type = "cpu";
 			compatible = "arm,ananke", "arm,armv8";
-			reg = <0x00 0x300>;
+			reg = <0x00 0x03>;
 			enable-method = "psci";
 			cpu-idle-states = <0x56>;
 			phandle = <0x51>;
@@ -2165,7 +2165,7 @@
 		cpu@0004 {
 			device_type = "cpu";
 			compatible = "arm,ananke", "arm,armv8";
-			reg = <0x00 0x10000>;
+			reg = <0x00 0x100>;
 			enable-method = "psci";
 			cpu-idle-states = <0x56>;
 			phandle = <0x52>;
@@ -2174,7 +2174,7 @@
 		cpu@0005 {
 			device_type = "cpu";
 			compatible = "arm,ananke", "arm,armv8";
-			reg = <0x00 0x10100>;
+			reg = <0x00 0x101>;
 			enable-method = "psci";
 			cpu-idle-states = <0x56>;
 			phandle = <0x53>;
@@ -2183,7 +2183,7 @@
 		cpu@0006 {
 			device_type = "cpu";
 			compatible = "arm,ananke", "arm,armv8";
-			reg = <0x00 0x10200>;
+			reg = <0x00 0x102>;
 			enable-method = "psci";
 			cpu-idle-states = <0x56>;
 			phandle = <0x54>;
@@ -2192,7 +2192,7 @@
 		cpu@0007 {
 			device_type = "cpu";
 			compatible = "arm,ananke", "arm,armv8";
-			reg = <0x00 0x10300>;
+			reg = <0x00 0x103>;
 			enable-method = "psci";
 			cpu-idle-states = <0x56>;
 			phandle = <0x55>;
