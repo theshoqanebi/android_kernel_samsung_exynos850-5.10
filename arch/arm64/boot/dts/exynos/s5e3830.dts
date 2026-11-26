@@ -1258,6 +1258,16 @@
 		ranges;
 		phandle = <0xfd>;
 
+		/*
+		 * Page the ramcon earlycon mirrors the log into (the stock ramoops
+		 * pmsg zone, inside stock log_pstore 0xf0f10000). Nothing else in
+		 * this tree reserves it, and ramcon keeps writing it (keep_bootcon).
+		 */
+		ramcon_pmsg@f0f14000 {
+			reg = <0x00 0xf0f14000 0x1000>;
+			no-map;
+		};
+
 		el3mon_reserve {
 			compatible = "exynos,el3mon";
 			reg = <0x00 0xbff80000 0x80000>;
