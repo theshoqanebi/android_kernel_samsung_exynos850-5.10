@@ -1953,6 +1953,8 @@
 		hto-timeout = <0x50>;
 		enable-ulp-mode;
 		support-cmdq;
+		/* eMMC CQE DCMD stalls the format/discard path and trips the watchdog */
+		disable-cqe-dcmd;
 		mmc-inline-crypt;
 		fifo-depth = <0x40>;
 		non-removable;

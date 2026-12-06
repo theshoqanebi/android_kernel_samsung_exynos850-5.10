@@ -1200,11 +1200,6 @@
 				};
 			};
 
-			but_zones {
-				#list-but-cells = <0x03>;
-				phandle = <0x14>;
-			};
-
 			aud3004x@07 {
 				compatible = "codec,aud3004x";
 				acpm-ipc-channel = <0x02>;
@@ -2065,6 +2060,11 @@
 			secgpio_dvs {
 				compatible = "samsung,s5e3830-secgpio-dvs";
 				status = "okay";
+			};
+
+			but_zones {
+				#list-but-cells = <0x03>;
+				phandle = <0x14>;
 			};
 
 			firmware {

@@ -324,6 +324,8 @@ void press_timeout_func(struct work_struct* work)
 		//NO TAIL Scenario : Delete Ib instance and free all memory space.
 		for (res_type = 0; res_type < allowed_res_count; res_type++) {
 			res = target_ib->ib_dt->res[allowed_resources[res_type]];
+			if (res.head_value == 0)
+				continue;
 
 			tv = find_update_target(target_ib->uniq_id, res.res_id);
 			if (tv == NULL) {
@@ -440,6 +442,8 @@ void release_timeout_func(struct work_struct* work)
 	mutex_lock(&sip_rel_lock);
 	for (res_type = 0; res_type < allowed_res_count; res_type++) {
 		res = target_ib->ib_dt->res[allowed_resources[res_type]];
+		if (res.head_value == 0)
+			continue;
 
 		tv = find_update_target(target_ib->uniq_id, res.res_id);
 		if (tv == NULL) {
